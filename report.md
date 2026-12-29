@@ -1,6 +1,6 @@
 manifest_id: mf-3813420dc5fcd1ab832ad6bf
 
-Status: IN_PROGRESS
+Status: COMPLETE
 
 # BeyondSaaS dental office FAQ answering staging funnel
 
