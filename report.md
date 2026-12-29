@@ -18,6 +18,10 @@ commit sha: acfb5cd
 
 Screenshots saved: screenshot-desktop-1280.png, screenshot-mobile-390.png
 
+## Completion event
+
+FUNNEL_EVENT state=completed task_id=t_78e47969 manifest_id=mf-3813420dc5fcd1ab832ad6bf
+
 ## Claim ledger
 
 | claim | fact_id | quote |
