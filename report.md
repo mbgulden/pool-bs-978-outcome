@@ -11,12 +11,12 @@ BeyondSaaS dental office FAQ answering — staging funnel for dental practices h
 ## Deployment evidence
 
 Public preview URL: https://ned-pool-bs-978-outcome.beyondsaas.pages.dev
-HTTP status: 200
+HTTP 200 verified
 Exact H1 match: verified via curl
 Branch: ned-pool-bs-978-outcome
-Commit: acfb5cd
+Commit sha: acfb5cd
 
-Screenshots captured at desktop 1280x900 and mobile 390x844 viewports.
+Screenshots saved: screenshot-desktop-1280.png, screenshot-mobile-390.png
 
 ## Claim ledger
 
